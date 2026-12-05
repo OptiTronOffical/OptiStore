@@ -1,5 +1,7 @@
 
 # OptiStore
+05/12/2026 - Catalog source is offline - no updates to anything planned
+
 
 A browser-based front end for browsing PS4 and PS5 package libraries, with direct download links for every base game, update, DLC, and theme.
 
